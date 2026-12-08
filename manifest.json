@@ -1,0 +1,21 @@
+{
+  "name": "NORIA — organizacja życia",
+  "short_name": "NORIA",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f4ed",
+  "theme_color": "#f5f4ed",
+  "description": "Planer dnia, cele, nawyki i dziennik.",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
