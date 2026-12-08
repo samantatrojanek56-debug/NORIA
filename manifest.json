@@ -1,15 +1,15 @@
 {
   "name": "NORIA — organizacja życia",
   "short_name": "NORIA",
-  "description": "Planer życia, cele, nawyki i rozwój osobisty.",
+  "description": "Planer dnia, cele, nawyki i rozwój osobisty.",
+  "lang": "pl",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f5f4ed",
   "theme_color": "#f5f4ed",
-  "lang": "pl",
   "icons": [
-    {"src":"icons/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
-    {"src":"icons/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"}
   ]
 }
